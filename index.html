@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <!-- set the character set -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- first step to a responsive site -->
+    <title>NYC Affordable Housing Questions</title>
+
+    <!-- FONT AWESOME -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Liter&family=Stack+Sans+Headline:wght@200..700&display=swap" rel="stylesheet">
+    <!-- Your styles should be called here -->
+<link rel="stylesheet" href="styles.css" />
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      	  <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      	  <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+      	<![endif]-->
+</head>
+
+<body>
+    <!-- YOUR CONTENT GOES HERE -->
+<div class="header">
+    <div class="progress-bar" id="myBar"></div>
+  </div>
+</div>
+<div class="headline">
+    <img src="vacant_flatbush.jpg" alt="A green, broken fence stands between two buildings in East Flatbush, Brooklyn.">
+    <p>A city-owned vacant lot in East Flatbush, Brooklyn. An analysis found the neighborhood has both high rent burden and multiple city-owned vacant parcels — a combination that could make it a target for future affordable housing development. (Screenshot from Google Maps)</p>  
+    <h1>Mamdani wants to build new affordable housing on city-owned vacant lots. Where might he build?</h1>
+    <h3><i>Southern Queens and Central Brooklyn may be ripe for new affordable housing projects, data shows.</i></h3>
+    <h4> By Ben Rappaport </h4>
+    </div>
+<hr>
+<div class="story">
+
+
+<p> Mayor-elect Zohran Mamdani has vowed to tackle New York City’s affordable housing crisis by building on thousands of vacant city-owned lots. But a <i>NYCity News Service</i> analysis shows a geographic mismatch that could complicate his housing pledge. </p>
+
+<p>New York City owns more than 2,400 vacant parcels, city data shows. Many of the highest-vacancy districts are in the city’s least populated areas, including the Far Rockaways, southern Staten Island, and large stretches of eastern Queens. These neighborhoods have ample open land but limited transit access and low-density zoning — major obstacles for large-scale affordable housing construction. </p>
+
+<p>The most realistic opportunity for Mamdani’s pledge to build <a href="https://www.zohranfornyc.com/policies/housing-by-and-for-new-york?ref=hellgatenyc.com" target="_blank">200,000 new, permanently affordable units</a> lies in neighborhoods with both high vacancy rates on city-owned property and high rent burden among residents.</p>
+
+<p>There are 17 such communities concentrated in three boroughs. Four of those districts are in the Bronx — including Melrose, Mott Haven, and University Heights — where more than 40% of residents spend a third or more of their income on rent. Five are in central Brooklyn neighborhoods like Flatbush, where rising costs have pushed thousands into rent stress. Eight are in Queens, including Ridgewood and parts of western Queens, where public land is more limited but vacancy rates remain high relative to population density.</p>
+
+<div class="vacancy_map">
+<iframe title="NYC Vacancy Rate of City-Owned Properties by Community District" aria-label="Choropleth map" id="datawrapper-chart-wOOSA" src="https://datawrapper.dwcdn.net/wOOSA/5/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="883" data-external="1"></iframe>
+</div>
+
+<br>
+
+<div class="rent_map">
+<iframe title="NYC Rent Burden Rate by Community Districts" aria-label="Choropleth map" id="datawrapper-chart-kezNO" src="https://datawrapper.dwcdn.net/kezNO/7/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="875" data-external="1"></iframe> 
+</div>
+
+<p>Mamdani has not yet detailed where new construction will occur. Julie Menin, the likely City Council Speaker, <a href="https://www.cityandstateny.com/personality/2025/12/menin-i-want-be-speaker-every-member/409917" target="_blank">echoed the mayoral-elect’s strong support for using publicly owned land</a> to speed up development, calling for the city to “utilize vacant or under-purposed buildings to build affordable housing.”</p>
+
+<p>But experts warn that simply having vacant parcels does not make them ideal for new housing projects.</p>
+
+<p>“For a piece of land to work for housing, it has to not have very strange site conditions,” said Jerilyn Perine, former executive director of Citizens Housing and Planning Council. “Just because something is on a list as city owned doesn’t mean there isn’t a title dispute that is ongoing or some other litigation. Everything has to be checked carefully.”</p>
+
+<p>Still, several dense neighborhoods like Flatbush, Ridgewood, and the central Bronx contain clusters of city-owned vacant properties that could have community buy-in to be developed quickly because of the high rent-burden. These districts may become the initial proving grounds for Mamdani’s public-land strategy.</p>
+
+<hr>
+
+    <!-- Your javascript should be called here -->
+<script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
+
+<script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
+<script>
+window.onscroll = function() {myFunction()};
+
+function myFunction() {
+  var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var scrolled = (winScroll / height) * 100;
+  document.getElementById("myBar").style.width = scrolled + "%";
+}
+</script>
+</html>
